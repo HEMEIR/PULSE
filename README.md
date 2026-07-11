@@ -1,4 +1,4 @@
-# PULSE: Proxy-Based Federated Learning with Temporal Control
+# PULSE: Proxy-driven Updatable Latent Sequence Estimator for Mitigating Data Heterogeneity in Federated Learning
 
 ## Introduction
 
